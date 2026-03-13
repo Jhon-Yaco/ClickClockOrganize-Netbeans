@@ -1,0 +1,17 @@
+# Archivos y carpetas compilados
+/target/
+
+# Metadatos del proyecto de NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Archivos de log
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

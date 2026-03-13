@@ -1,0 +1,168 @@
+/* ==================================================================== */
+/*          ARCHIVO Style.css - CÓDIGO MAESTRO Y DEFINITIVO             */
+/* ==================================================================== */
+
+/* --- 1. Estilos Globales (Para TODAS las páginas) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #2c3e50; /* ¡EL COLOR DE FONDO CORRECTO! */
+    color: #ecf0f1;           /* Un blanco suave para el texto */
+    text-align: center;
+}
+
+/* --- 2. Estructura Principal (Contenedor para centrar todo) --- */
+.container {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.logo-img {
+    width: 80px;
+    margin: 0 auto 15px;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* --- 3. Menú de Navegación --- */
+nav#menu ul { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0 0 20px 0; 
+}
+
+nav#menu ul li { 
+    display: block; /* Un botón por línea */
+    margin-bottom: 10px; 
+}
+
+nav#menu ul li a { 
+    display: block;
+    color: white; 
+    background-color: #34495e;
+    text-decoration: none; 
+    border: 1px solid #4a6fa5; 
+    padding: 15px; 
+    border-radius: 5px; 
+    transition: background-color 0.3s ease;
+}
+
+nav#menu ul li a:hover {
+    background-color: #4a6fa5;
+}
+
+nav#menu ul li a.active { /* Para resaltar la página actual */
+    background-color: #2980b9;
+    border-color: #3498db;
+    font-weight: bold;
+}
+
+/* --- 4. Contenido Principal (El recuadro oscuro que envuelve todo) --- */
+.main-content {
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    text-align: left; /* Alinea el texto del contenido a la izquierda */
+}
+
+/* --- 5. Estilos Específicos para el Formulario de Alarma --- */
+/* Estos estilos solo se aplicarán dentro del .main-content */
+.main-content label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.main-content input[type="time"],
+.main-content select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: #34495e;
+    border: 1px solid #4a6fa5;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.main-content .dias-semana div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.main-content .dias-semana label {
+    font-weight: normal; /* Quita la negrita de los días L, M, X... */
+}
+
+.main-content button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.main-content button[type="submit"]:hover {
+    background-color: #3498db;
+}
+
+/* --- 6. Estilos para la Lista de Alarmas Guardadas --- */
+#contenedor-alarmas {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #4a6fa5;
+}
+
+#contenedor-alarmas h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.alarma-item {
+    background-color: #34495e;
+    border: 1px solid #4a6fa5;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.alarma-item.pausada {
+    background-color: #5d6d7e;
+    opacity: 0.7;
+}
+
+.alarma-item p {
+    margin: 0; /* Quita el margen de los párrafos dentro del item */
+}
+
+.alarma-item .actions button {
+    width: auto;
+    padding: 6px 12px;
+    font-size: 14px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.alarma-item .btn-eliminar { background-color: #e74c3c; }
+.alarma-item .btn-pausar { background-color: #f39c12; }
+.alarma-item .btn-pausar[data-activa="false"] { background-color: #2ecc71; }

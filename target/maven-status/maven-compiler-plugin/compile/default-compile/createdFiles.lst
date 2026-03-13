@@ -1,0 +1,7 @@
+com\mycompany\clickclockorganize\resources\JakartaEE10Resource.class
+com\mycompany\clickclockorganize\ConexionDAO.class
+com\mycompany\clickclockorganize\Alarma.class
+com\mycompany\clickclockorganize\AlarmaServlet.class
+com\mycompany\clickclockorganize\EliminarAlarmaServlet.class
+com\mycompany\clickclockorganize\AlarmaDAO.class
+com\mycompany\clickclockorganize\JakartaRestConfiguration.class
